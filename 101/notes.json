@@ -1,5 +1,14 @@
 {
-  "status": [],
+  "status": [
+    {
+      "provision": "Art. 197 Ziff. 1 (Beitritt der Schweiz zur UNO)",
+      "state": "spent",
+      "by": "accession of Switzerland to the United Nations; UN Charter in force for Switzerland 2002-09-10 (SR 0.120)",
+      "date": "2002-09-10",
+      "source": "https://fedlex.data.admin.ch/eli/cc/2003/160",
+      "basis": "own terms (Art. 197 Ziff. 1: Switzerland accedes to the UN; the Federal Council applies for membership); event confirmed by Fedlex SR 0.120, dateEntryInForce 2002-09-10"
+    }
+  ],
   "notes": [
     {
       "provision": "Titel",
