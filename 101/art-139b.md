@@ -1,10 +1,6 @@
 # Art. 139b Verfahren bei Initiative und Gegenentwurf
 
-1 Die Stimmberechtigten stimmen gleichzeitig ab über
-
-  - a. die Volksinitiative oder die ihr entsprechende Änderung und
-
-  - b. den Gegenentwurf der Bundesversammlung.
+1 ...
 
 2 Sie können beiden Vorlagen zustimmen. In der Stichfrage können sie angeben, welcher Vorlage sie den Vorrang geben, falls beide angenommen werden.
 
