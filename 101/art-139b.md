@@ -1,6 +1,6 @@
 # Art. 139b Verfahren bei Initiative und Gegenentwurf
 
-1 ...
+1 …
 
 2 Sie können beiden Vorlagen zustimmen. In der Stichfrage können sie angeben, welcher Vorlage sie den Vorrang geben, falls beide angenommen werden.
 
