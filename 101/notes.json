@@ -1,0 +1,940 @@
+{
+  "status": [],
+  "notes": [
+    {
+      "provision": "Titel",
+      "note": "Angenommen in der Volksabstimmung vom 18. April 1999 (BB vom 18. Dez. 1998, BRB vom 11. Aug. 1999 – AS 1999 2556; BBl 1997 I 1; 1999 162, 5986).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 5a",
+      "note": "Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291; 2003 6591; 2005 951).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 10a",
+      "note": "Angenommen in der Volksabstimmung vom 7. März 2021, in Kraft seit 7. März 2021 (BB vom 19. Juni 2020, BRB vom 31. Mai 2021 – AS 2021 310; BBl 2017 6447; 2019 2913; 2020 5507; 2021 1185).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 10a",
+      "note": "* Mit Übergangsbestimmung.",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 29a",
+      "note": "Angenommen in der Volksabstimmung vom 12. März 2000, in Kraft seit 1. Jan. 2007 (BB vom 8. Okt. 1999, BRB vom 17. Mai 2000, BB vom 8. März 2005 – AS 2002 3148; 2006 1059; BBl 1997 I 1; 1999 8633; 2000 2990; 2001 4202).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 38",
+      "note": "Angenommen in der Volksabstimmung vom 12. Febr. 2017, in Kraft seit 12. Febr. 2017 (BB vom 30. Sept. 2016, BRB vom 13. April 2017 – AS 2017 2643; BBl 2015 769, 1327; 2017 3387).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 41",
+      "note": "Angenommen in der Volksabstimmung vom 13. Febr. 2022, in Kraft seit 13. Febr. 2022 (BB vom 1. Okt. 2021, BRB vom 11. Apr. 2022 – AS 2022 241; BBl 2019 6883; 2020 7049; 2021 2315; 2022 895).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 42",
+      "note": "Aufgehoben in der Volksabstimmung vom 28. Nov. 2004, mit Wirkung seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291; 2003 6591; 2005 951).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 43a",
+      "note": "Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291; 2003 6591; 2005 951).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 46",
+      "note": "Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291; 2003 6591; 2005 951).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 46",
+      "note": "Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291; 2003 6591; 2005 951).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 47",
+      "note": "Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291; 2003 6591; 2005 951).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 48",
+      "note": "Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291; 2003 6591; 2005 951).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 48",
+      "note": "Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291; 2003 6591; 2005 951).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 48a",
+      "note": "Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291; 2003 6591; 2005 951).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 48a",
+      "note": "Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479, 5547 7273; 2006 6725).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 48a",
+      "note": "Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479, 5547 7273; 2006 6725).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 58",
+      "note": "Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291; 2003 6591; 2005 951).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 60",
+      "note": "Aufgehoben in der Volksabstimmung vom 28. Nov. 2004, mit Wirkung seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291; 2003 6591; 2005 951).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 61a",
+      "note": "Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479, 5547 7273; 2006 6725).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 61a",
+      "note": "Berichtigt von der Redaktionskommission der BVers, Art. 58 Abs. 1 ParlG (SR 171.10).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 62",
+      "note": "* Mit Übergangsbestimmung.",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 62",
+      "note": "Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479, 5547 7273; 2006 6725).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 62",
+      "note": "Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291; 2003 6591; 2005 951).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 62",
+      "note": "Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479, 5547 7273; 2006 6725).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 62",
+      "note": "Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479, 5547 7273; 2006 6725).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 62",
+      "note": "Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479, 5547 7273; 2006 6725).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 63",
+      "note": "Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479, 5547 7273; 2006 6725).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 63a",
+      "note": "Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479, 5547 7273; 2006 6725).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 64",
+      "note": "Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479, 5547 7273; 2006 6725).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 64",
+      "note": "Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479, 5547 7273; 2006 6725).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 64a",
+      "note": "Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479, 5547 7273; 2006 6725).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 65",
+      "note": "Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479, 5547 7273; 2006 6725).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 66",
+      "note": "Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479, 5547 7273; 2006 6725).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 66",
+      "note": "Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479, 5547 7273; 2006 6725).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 67",
+      "note": "Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479, 5547 7273; 2006 6725).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 67",
+      "note": "Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479, 5547 7273; 2006 6725).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 67a",
+      "note": "Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 23. Sept. 2012 (BB vom 15. März 2012, BRB vom 29. Jan. 2013 – AS 2013 435; BBl 2009 613; 2010 1; 2012 3443, 6899; 2013 1135).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 72",
+      "note": "Angenommen in der Volksabstimmung vom 29. Nov. 2009, in Kraft seit 29. Nov. 2009 (BB vom 12. Juni 2009, BRB vom 5. Mai 2010 – AS 2010 2161; BBl 2008 6851, 7603; 2009 4381; 2010 3437).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 75a",
+      "note": "Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291; 2003 6591; 2005 951).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 75b",
+      "note": "Angenommen in der Volksabstimmung vom 11. März 2012, in Kraft seit 11. März 2012 (BB vom 17. Juni 2011, BRB vom 20. Juni 2012 – AS 2012 3627; BBl 2008 1113, 8757; 2011 4825; 2012 6623).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 75b",
+      "note": "* Mit Übergangsbestimmung.",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 81a",
+      "note": "Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. Jan. 2016 (BB vom 20. Juni 2013, BRB vom 13. Mai 2014, BRB vom 2. Juni 2014, BRB vom 6. Juni 2014 – AS 2015 645; BBl 2010 6637; 2012 1577; 2013 4725, 6518; 2014 4113, 4117).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 83",
+      "note": "Angenommen in der Volksabstimmung vom 12. Febr. 2017, in Kraft seit 1. Jan. 2018 (BB vom 30. Sept. 2016, BRB vom 10. Nov. 2016 – AS 2017 6731; BBl 2015 2065; 2016 7587; 2017 3387).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 84",
+      "note": "* Mit Übergangsbestimmung.",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 85",
+      "note": "* Mit Übergangsbestimmung.",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 85",
+      "note": "Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. Jan. 2016 (BB vom 20. Juni 2013, BRB vom 13. Mai 2014, BRB vom 2. Juni 2014, BRB vom 6. Juni 2014 – AS 2015 645; BBl 2010 6637; 2012 1577; 2013 4725, 6518; 2014 4113, 4117).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 85a",
+      "note": "Angenommen in der Volksabstimmung vom 12. Febr. 2017, in Kraft seit 1. Jan. 2018 (BB vom 30. Sept. 2016, BRB vom 10. Nov. 2016 – AS 2017 6731; BBl 2015 2065; 2016 7587; 2017 3387).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 86",
+      "note": "Angenommen in der Volksabstimmung vom 12. Febr. 2017, in Kraft seit 1. Jan. 2018, Abs. 2 Bst. g und 3 Bst. g in in Kraft seit 1. Jan. 2020 (BB vom 30. Sept. 2016, BRB vom 10. Nov. 2016 – AS 2017 6731; BBl 2015 2065; 2016 7587; 2017 3387).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 86",
+      "note": "* Mit Übergangsbestimmung.",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 87",
+      "note": "* Mit Übergangsbestimmung.",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 87a",
+      "note": "Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. Jan. 2016 (BB vom 20. Juni 2013, BRB vom 13. Mai 2014, BRB vom 2. Juni 2014, BRB vom 6. Juni 2014 – AS 2015 645; BBl 2010 6637; 2012 1577; 2013 4725, 6518; 2014 4113, 4117).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 87a",
+      "note": "* Mit Übergangsbestimmung.",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 87b",
+      "note": "Angenommen in der Volksabstimmung vom 12. Febr. 2017, in Kraft seit 1. Jan. 2018 (BB vom 30. Sept. 2016, BRB vom 10. Nov. 2016 – AS 2017 6731; BBl 2015 2065; 2016 7587; 2017 3387).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 88",
+      "note": "Angenommen in der Volksabstimmung vom 23. Sept. 2018, in Kraft seit 23. Sept. 2018 (BB vom 13. März 2018, BRB vom 27. Jan. 2019 – AS 2019 525; BBl 2016 1791; 2017 5901; 2018 1859; 2019 1311).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 90",
+      "note": "* Mit Übergangsbestimmung.",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 95",
+      "note": "* Mit Übergangsbestimmung.",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 95",
+      "note": "Angenommen in der Volksabstimmung vom 3. März 2013, in Kraft seit 3. März 2013 (BRB vom 15. Nov. 2012 und 30. April 2013 – AS 2013 1303; BBl 2006 8755; 2008 2577; 2009 299; 2012 9219; 2013 3129).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 102",
+      "note": "* Mit Übergangsbestimmung.",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 103",
+      "note": "* Mit Übergangsbestimmung.",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 104a",
+      "note": "Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 24. Sept. 2017 (BB vom 14. März 2017, BRB vom 30. Nov. 2017 – AS 2017 6735; BBl 2014 6135; 2015 5753; 2017 2495, 7829).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 106",
+      "note": "Angenommen in der Volksabstimmung vom 11. März 2012, in Kraft seit 11. März 2012 (BB vom 29. Sept. 2011, BRB vom 20. Juni 2012 – AS 2012 3629; BBl 2009 7019; 2010 7961; 2012 6623).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 110",
+      "note": "* Mit Übergangsbestimmung.",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 112",
+      "note": "* Mit Übergangsbestimmung.",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 112",
+      "note": "Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291; 2003 6591; 2005 951).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 112",
+      "note": "Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291; 2003 6591; 2005 951).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 112",
+      "note": "Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291; 2003 6591; 2005 951).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 112",
+      "note": "Aufgehoben in der Volksabstimmung vom 28. Nov. 2004, mit Wirkung seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291; 2003 6591; 2005 951).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 112a",
+      "note": "Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291; 2003 6591; 2005 951).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 112b",
+      "note": "Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291; 2003 6591; 2005 951).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 112b",
+      "note": "* Mit Übergangsbestimmung.",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 112c",
+      "note": "Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291; 2003 6591; 2005 951).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 112c",
+      "note": "* Mit Übergangsbestimmung.",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 113",
+      "note": "* Mit Übergangsbestimmung.",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 117a",
+      "note": "Angenommen in der Volksabstimmung vom 18. Mai 2014, in Kraft seit 18. Mai 2014 (BB vom 19. Sept. 2013, BRB vom 18. Aug. 2014 – AS 2014 2769; BBl 2010 2939; 2011 7553; 2013 7347; 2014 6349).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 117b",
+      "note": "Angenommen in der Volksabstimmung vom 28. Nov. 2021, in Kraft seit 28. Nov. 2021 (BB vom 18. Juni 2021, BRB vom 11. Apr. 2022 – AS 2022 240; BBl 2017 7724; 2018 7653; 2021 1488; 2022 894).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 117b",
+      "note": "* Mit Übergangsbestimmung.",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 118",
+      "note": "Angenommen in der Volksabstimmung vom 13. Febr. 2022, in Kraft seit 13. Febr. 2022 (BB vom 1. Okt. 2021, BRB vom 11. Apr. 2022 – AS 2022 241; BBl 2019 6883; 2020 7049; 2021 2315; 2022 895).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 118",
+      "note": "* Mit Übergangsbestimmung.",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 118a",
+      "note": "Angenommen in der Volksabstimmung vom 17. Mai 2009, in Kraft seit 17. Mai 2009 (BB vom 3. Okt. 2008, BRB vom 21. Okt. 2009 – AS 2009 5325; BBl 2005 6001; 2006 7591; 2008 8229; 2009 7539).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 118b",
+      "note": "Angenommen in der Volksabstimmung vom 7. März 2010, in Kraft seit 7. März 2010 (BB vom 25. Sept. 2009, BRB vom 15. April 2010 – AS 2010 1569; BBl 2007 6713; 2009 6649; 2010 2625).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 119",
+      "note": "Angenommen in der Volksabstimmung vom 14. Juni 2015, in Kraft seit 14. Juni 2015 (BB vom 12. Dez. 2014, BRB vom 21. Aug. 2015 – AS 2015 2887; BBl 2013 5853; 2014 9675; 2015 6313).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 119a",
+      "note": "Angenommen in der Volksabstimmung vom 7. Febr. 1999, in Kraft seit 1. Jan. 2000 (BB vom 26. Juni 1998, BRB vom 23. März 1999 – AS 1999 1341; BBl 1997 III 653; 1998 3473; 1999 2912, 8768).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 120",
+      "note": "* Mit Übergangsbestimmung.",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 121",
+      "note": "* Mit Übergangsbestimmung.",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 121",
+      "note": "Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 9. Febr. 2014 (BB vom 27. Sept. 2013, BRB vom 13. Mai 2014 – AS 2014 1391; BBl 2011 6269; 2012 3869; 2013 291, 7351; 2014 4117).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 121",
+      "note": "Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010 (BB vom 18. Juni 2010, BRB 17. März 2011 – AS 2011 1199; BBl 2008 1927; 2009 5097; 2010 4241; 2011 2771).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 121",
+      "note": "Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010 (BB vom 18. Juni 2010, BRB 17. März 2011 – AS 2011 1199; BBl 2008 1927; 2009 5097; 2010 4241; 2011 2771).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 121",
+      "note": "Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010 (BB vom 18. Juni 2010, BRB 17. März 2011 – AS 2011 1199; BBl 2008 1927; 2009 5097; 2010 4241; 2011 2771).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 121",
+      "note": "Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010 (BB vom 18. Juni 2010, BRB 17. März 2011 – AS 2011 1199; BBl 2008 1927; 2009 5097; 2010 4241; 2011 2771).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 121a",
+      "note": "Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 9. Febr. 2014 (BB vom 27. Sept. 2013, BRB vom 13. Mai 2014 – AS 2014 1391; BBl 2011 6269; 2012 3869; 2013 291, 7351; 2014 4117).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 121a",
+      "note": "* Mit Übergangsbestimmung.",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 122",
+      "note": "Angenommen in der Volksabstimmung vom 12. März 2000, in Kraft seit 1. Jan. 2007 (BB vom 8. Okt. 1999, BRB vom 17. Mai 2000, BB vom 8. März 2005 – AS 2002 3148; 2006 1059; BBl 1997 I 1; 1999 8633; 2000 2990; 2001 4202).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 123",
+      "note": "Angenommen in der Volksabstimmung vom 12. März 2000, in Kraft seit 1. April 2003 (BB vom 8. Okt. 1999, BRB vom 17. Mai 2000, BB vom 24. Sept. 2002 – AS 2002 3148; BBl 1997 I 1; 1999 8633; 2000 2990; 2001 4202).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 123",
+      "note": "Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291; 2003 6591; 2005 951).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 123a",
+      "note": "Angenommen in der Volksabstimmung vom 8. Febr. 2004, in Kraft seit 8. Febr. 2004 (BB vom 20. Juni 2003, BRB vom 21. April 2004 – AS 2004 2341; BBl 2000 3336; 2001 3433; 2003 4434; 2004 2199).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 123b",
+      "note": "Angenommen in der Volksabstimmung vom 30. Nov. 2008, in Kraft seit 30. Nov. 2008 (BB vom 13. Juni 2008, BRB vom 23. Jan. 2009 – AS 2009 471; BBl 2006 3657; 2007 5369; 2008 5245; 2009 605).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 123c",
+      "note": "Angenommen in der Volksabstimmung vom 18. Mai 2014, in Kraft seit 18. Mai 2014 (BRB vom 20. Febr. 2014 – AS 2014 2771; BBl 2009 7021; 2011 4435; 2012 8819; 2014 6349, 1779).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 126",
+      "note": "Angenommen in der Volksabstimmung vom 2. Dez. 2001, in Kraft seit 2. Dez. 2001 (BB vom 22. Juni 2001, BRB vom 4. Febr. 2002 – AS 2002 241; BBl 2000 4653; 2001 2387, 2878; 2002 1209).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 128",
+      "note": "* Mit Übergangsbestimmung.",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 128",
+      "note": "Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2007 (BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006 – AS 2006 1057; BBl 2003 1531; 2004 1363; 2005 951).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 128",
+      "note": "Aufgehoben in der Volksabstimmung vom 28. Nov. 2004, mit Wirkung seit 1. Jan. 2007 (BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006 – AS 2006 1057; BBl 2003 1531; 2004 1363; 2005 951).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 128",
+      "note": "Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291; 2003 6591; 2005 951).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 129a",
+      "note": "Angenommen in der Volksabstimmung vom 18. Juni 2023, in Kraft seit 1. Jan. 2024 (BB vom 16. Dez. 2022, BRB vom 12. April 2023, BRB vom 28. Aug. 2023 – AS 2023 482; BBl 2022 1700; 2023 970, 2015).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 130",
+      "note": "Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2007 (BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006 – AS 2006 1057; BBl 2003 1531; 2004 1363; 2005 951).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 130",
+      "note": "* Mit Übergangsbestimmung.",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 130",
+      "note": "Seit dem 1. Jan. 2024 beträgt der Sondersatz für Beherbergungsleistungen 3,8 % (Art. 25 Abs. 4 des Mehrwertsteuergesetzes vom 12. Juni 2009 – SR 641.20).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 130",
+      "note": "Seit dem 1. Jan. 2024 betragen die Mehrwertsteuersätze 8,1 % (Normalsatz) und 2,6 % (ermässigter Satz) (Art. 25 Abs. 1 und 2 des Mehrwertsteuergesetzes vom 12. Juni 2009 – SR 641.20).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 130",
+      "note": "Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. Jan. 2016 (BB vom 20. Juni 2013, BRB vom 13. Mai 2014, BRB vom 2. Juni 2014, BRB vom 6. Juni 2014 – AS 2015 645; BBl 2010 6637; 2012 1577; 2013 4725, 6518; 2014 4113, 4117).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 130",
+      "note": "Angenommen in der Volksabstimmung vom 25. Sept. 2022, in Kraft seit 1. Jan. 2024 (BB vom 17. Dez. 2021, BRB vom 9. Dez. 2022, BRB vom 20. Febr. 2023 – AS 2023 91; BBl 2019 6305; 2021 2991; 2023 486).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 130",
+      "note": "Angenommen in der Volksabstimmung vom 25. Sept. 2022, in Kraft seit 1. Jan. 2024 (BB vom 17. Dez. 2021, BRB vom 9. Dez. 2022, BRB vom 20. Febr. 2023 – AS 2023 91; BBl 2019 6305; 2021 2991; 2023 486).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 131",
+      "note": "* Mit Übergangsbestimmung.",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 131",
+      "note": "Angenommen in der Volksabstimmung vom 12. Febr. 2017, in Kraft seit 1. Jan. 2018 (BB vom 30. Sept. 2016, BRB vom 10. Nov. 2016 – AS 2017 6731; BBl 2015 2065; 2016 7587; 2017 3387).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 131",
+      "note": "Angenommen in der Volksabstimmung vom 12. Febr. 2017, in Kraft seit 1. Jan. 2018 (BB vom 30. Sept. 2016, BRB vom 10. Nov. 2016 – AS 2017 6731; BBl 2015 2065; 2016 7587; 2017 3387).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 132",
+      "note": "Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291; 2003 6591; 2005 951).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 135",
+      "note": "Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291; 2003 6591; 2005 951).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 138",
+      "note": "Angenommen in der Volksabstimmung vom 9. Febr. 2003, in Kraft seit 1. Aug. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003, BB vom 19. Juni 2003 – AS 2003 1949; BBl 2001 4803, 6080; 2002 6485; 2003 3111, 3954, 3960).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 139",
+      "note": "Angenommen in der Volksabstimmung vom 27. Sept. 2009, in Kraft seit 27. Sept. 2009 (BB vom 19. Dez. 2008, BRB vom 1. Dez. 2009 – AS 2009 6409; BBl 2008 2891, 2907; 2009 13, 8719).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 139a",
+      "note": "Angenommen in der Volksabstimmung vom 9. Febr. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003 – AS 2003 1949; BBl 2001 4803, 6080; 2002 6485; 2003 3111). Aufgehoben in der Volksabstimmung vom 27. Sept. 2009, mit Wirkung seit 27. Sept. 2009 (BB vom 19. Dez. 2008, BRB vom 1. Dez. 2009 – AS 2009 6409; BBl 2008 2891, 2907; 2009 13, 8719). Dieser Art. in der Fassung des BB vom 4. Okt. 2002 ist nie in Kraft getreten.",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 139b",
+      "note": "Angenommen in der Volksabstimmung vom 9. Febr. 2003, Abs. 2 und 3 in Kraft seit 1. Aug. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003, BB vom 19. Juni 2003 – AS 2003 1949; BBl 2001 4803, 6080; 2002 6485; 2003 3111, 3954, 3960). Abs. 1 in der Fassung des BB vom 4. Okt. 2002 ist nie in Kraft getreten.",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 139b",
+      "note": "Angenommen in der Volksabstimmung vom 27. Sept. 2009, in Kraft seit 27. Sept. 2009 (BB vom 19. Dez. 2008, BRB vom 1. Dez. 2009 – AS 2009 6409; BBl 2008 2891, 2907; 2009 13, 8719).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 140",
+      "note": "Angenommen in der Volksabstimmung vom 9. Febr. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003 – AS 2003 1949; BBl 2001 4803, 6080; 2002 6485; 2003 3111). Aufgehoben in der Volksabstimmung vom 27. Sept. 2009, mit Wirkung seit 27. Sept. 2009 (BB vom 19. Dez. 2008, BRB vom 1. Dez. 2009 – AS 2009 6409; BBl 2008 2891, 2907; 2009 13 8719). Dieser Bst. in der Fassung des BB vom 4. Okt. 2002 ist nie in Kraft getreten.",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 140",
+      "note": "Angenommen in der Volksabstimmung vom 27. Sept. 2009, in Kraft seit 27. Sept. 2009 (BB vom 19. Dez. 2008, BRB vom 1. Dez. 2009 – AS 2009 6409; BBl 2008 2891, 2907; 2009 13, 8719).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 141",
+      "note": "Angenommen in der Volksabstimmung vom 9. Febr. 2003, in Kraft seit 1. Aug. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003, BB vom 19. Juni 2003 – AS 2003 1949; BBl 2001 4803, 6080; 2002 6485; 2003 3111, 3954, 3960).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 141",
+      "note": "Angenommen in der Volksabstimmung vom 9. Febr. 2003, in Kraft seit 1. Aug. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003, BB vom 19. Juni 2003 – AS 2003 1949; BBl 2001 4803, 6080; 2002 6485; 2003 3111, 3954, 3960).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 141",
+      "note": "Aufgehoben in der Volksabstimmung vom 9. Febr. 2003, mit Wirkung seit 1. Aug. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003, BB vom 19. Juni 2003 – AS 2003 1949; BBl 2001 4803, 6080; 2002 6485; 2003 3111, 3954, 3960).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 141a",
+      "note": "Angenommen in der Volksabstimmung vom 9. Febr. 2003, in Kraft seit 1. Aug. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003, BB vom 19. Juni 2003 – AS 2003 1949; BBl 2001 4803, 6080; 2002 6485; 2003 3111, 3954, 3960).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 156",
+      "note": "Angenommen in der Volksabstimmung vom 27. Sept. 2009, in Kraft seit 27. Sept. 2009 (BB vom 19. Dez. 2008, BRB vom 1. Dez. 2009 – AS 2009 6409; BBl 2008 2891, 2907; 2009 13, 8719).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 156",
+      "note": "Angenommen in der Volksabstimmung vom 27. Sept. 2009, in Kraft seit 27. Sept. 2009 (BB vom 19. Dez. 2008, BRB vom 1. Dez. 2009 – AS 2009 6409; BBl 2008 2891, 2907; 2009 13, 8719).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 156",
+      "note": "Angenommen in der Volksabstimmung vom 9. Febr. 2003, Bst. a und d in Kraft seit 1. Aug. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003, BB vom 19. Juni 2003 – AS 2003 1949; BBl 2001 4803, 6080; 2002 6485; 2003 3111, 3954, 3960).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 159",
+      "note": "Angenommen in der Volksabstimmung vom 2. Dez. 2001, in Kraft seit 2. Dez. 2001 (BB vom 22. Juni 2001, BRB vom 4. Febr. 2002 – AS 2002 241; BBl 2000 4653; 2001 2387, 2878; 2002 1209).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 159",
+      "note": "Angenommen in der Volksabstimmung vom 2. Dez. 2001, in Kraft seit 2. Dez. 2001 (BB vom 22. Juni 2001, BRB vom 4. Febr. 2002 – AS 2002 241; BBl 2000 4653; 2001 2387, 2878; 2002 1209).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 175",
+      "note": "Angenommen in der Volksabstimmung vom 7. Febr. 1999, in Kraft seit 1. Jan. 2000 (BB vom 9. Okt. 1998, BRB vom 2. März 1999 – AS 1999 1239; BBl 1993 IV 554, 1994 III 1370; 1998 4800; 1999 2475, 8768).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 175",
+      "note": "Angenommen in der Volksabstimmung vom 7. Febr. 1999, in Kraft seit 1. Jan. 2000 (BB vom 9. Okt. 1998, BRB vom 2. März 1999 – AS 1999 1239; BBl 1993 IV 554; 1994 III 1370; 1998 4800; 1999 2475, 8768).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "nach Art. 187",
+      "note": "Angenommen in der Volksabstimmung vom 12. März 2000, in Kraft seit 1. Jan. 2007 (BB vom 8. Okt. 1999, BRB vom 17. Mai 2000, BB vom 8. März 2005 – AS 2002 3148; 2006 1059; BBl 1997 I 1; 1999 8633; 2000 2990; 2001 4202).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 189",
+      "note": "Angenommen in der Volksabstimmung vom 9. Febr. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003 – AS 2003 1949; BBl 2001 4803, 6080; 2002 6485; 2003 3111). Aufgehoben in der Volksabstimmung vom 27. Sept. 2009, mit Wirkung seit 27. Sept. 2009 (BB vom 19. Dez. 2008, BRB vom 1. Dez. 2009 – AS 2009 6409; BBl 2008 2891, 2907; 2009 13, 8719). Dieser Abs. in der Fassung des BB vom 4. Okt. 2002 ist nie in Kraft getreten.",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 191a",
+      "note": "Angenommen in der Volksabstimmung vom 12. März 2000, Abs. 1 in Kraft seit 1. April 2003 und die Abs. 2 und 3 seit 1. Sept. 2005 (BB vom 8. Okt. 1999, BRB vom 17. Mai 2000, BB vom 24. Sept. 2002 und 2. März 2005 – AS 2002 3148; 2005 1475; BBl 1997 I 1; 1999 8633; 2000 2990; 2001 4202; 2004 4787).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 196",
+      "note": "Angenommen in der Volksabstimmung vom 3. März 2002, in Kraft seit 3. März 2002 (BB vom 5. Okt. 2001, BRB vom 26. April 2002 – AS 2002 885; BBl 2000 2453; 2001 1183, 5731; 2002 3690).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 196",
+      "note": "SR 741.01",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 196",
+      "note": "SR 641.81",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 196",
+      "note": "Angenommen in der Volksabstimmung vom 12. Febr. 2017, in Kraft seit 1. Jan. 2018 (BB vom 30. Sept. 2016, BRB vom 10. Nov. 2016 – AS 2017 6731; BBl 2015 2065; 2016 7587; 2017 3387).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 196",
+      "note": "Angenommen in der Volksabstimmung vom 12. Febr. 2017, in Kraft seit 1. Jan. 2018 (BB vom 30. Sept. 2016, BRB vom 10. Nov. 2016 – AS 2017 6731; BBl 2015 2065; 2016 7587; 2017 3387).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 196",
+      "note": "Angenommen in der Volksabstimmung vom 12. Febr. 2017, in Kraft seit 1. Jan. 2018 (BB vom 30. Sept. 2016, BRB vom 10. Nov. 2016 – AS 2017 6731; BBl 2015 2065; 2016 7587; 2017 3387).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 196",
+      "note": "Angenommen in der Volksabstimmung vom 12. Febr. 2017, in Kraft seit 1. Jan. 2018 (BB vom 30. Sept. 2016, BRB vom 10. Nov. 2016 – AS 2017 6731; BBl 2015 2065; 2016 7587; 2017 3387).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 196",
+      "note": "Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. Jan. 2016 (BB vom 20. Juni 2013, BRB vom 13. Mai 2014, BRB vom 2. Juni 2014, BRB vom 6. Juni 2014 – AS 2015 645; BBl 2010 6637; 2012 1577; 2013 4725, 6518; 2014 4113, 4117).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 196",
+      "note": "Art. 106 hat seit dem 11. März 2012 eine neue Fassung.",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 196",
+      "note": "SR 822.11",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 196",
+      "note": "Aufgehoben in der Volksabstimmung vom 28. Nov. 2004, mit Wirkung seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291; 2003 6591; 2005 951).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 196",
+      "note": "Art. 126 hat seit dem 2. Dez. 2001 eine neue Fassung.",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 196",
+      "note": "Angenommen in der Volksabstimmung vom 4. März 2018, in Kraft seit 1. Jan. 2021 (BB vom 16. Juni 2017, BRB vom 13. Febr. 2019 – AS 2019 769; BBl 2016 6221; 2017 4205; 2018 2761).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 196",
+      "note": "Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2007 (BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006 – AS 2006 1057; BBl 2003 1531; 2004 1363; 2005 951).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 196",
+      "note": "Angenommen in der Volksabstimmung vom 27. Sept. 2009, in Kraft seit 1. Jan. 2011 (BB vom 13. Juni 2008 und vom 12. Juni 2009, BRB vom 7. Sept. 2010 – AS 2010 3821; BBl 2005 4623; 2008 5241; 2009 4371, 4377, 4379, 8719).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 196",
+      "note": "Angenommen in der Volksabstimmung vom 4. März 2018, in Kraft seit 1. Jan. 2021 (BB vom 16. Juni 2017, BRB vom 13. Febr. 2019 – AS 2019 769; BBl 2016 6221; 2017 4205; 2018 2761).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 196",
+      "note": "Angenommen in der Volksabstimmung vom 27. Sept. 2009, in Kraft seit 1. Jan. 2011 (BB vom 13. Juni 2008 und vom 12. Juni 2009, BRB vom 7. Sept. 2010 – AS 2010 3821; BBl 2005 4623; 2008 5241; 2009 4371, 4377, 4379, 8719).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 196",
+      "note": "SR 641.20",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 196",
+      "note": "Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. Jan. 2016 (BB vom 20. Juni 2013, BRB vom 13. Mai 2014, BRB vom 2. Juni 2014, BRB vom 6. Juni 2014 – AS 2015 645; BBl 2010 6637; 2012 1577; 2013 4725, 6518; 2014 4113, 4117).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 196",
+      "note": "Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. Jan. 2016 (BB vom 20. Juni 2013, BRB vom 13. Mai 2014, BRB vom 2. Juni 2014, BRB vom 6. Juni 2014 – AS 2015 645; BBl 2010 6637; 2012 1577; 2013 4725, 6518; 2014 4113, 4117).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 196",
+      "note": "Aufgehoben in der Volksabstimmung vom 4. März 2018, mit Wirkung seit 1. Jan. 2021 (BB vom 16. Juni 2017, BRB vom 13. Febr. 2019 – AS 2019 769; BBl 2016 6221, 2017 4205; 2018 2761).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 196",
+      "note": "Aufgehoben in der Volksabstimmung vom 28. Nov. 2004, mit Wirkung seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291; 2003 6591; 2005 951).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 197",
+      "note": "Angenommen in der Volksabstimmung vom 3. März 2002, in Kraft seit 3. März 2002 (BB vom 5. Okt. 2001, BRB vom 26. April 2002 – AS 2002 885; BBl 2000 2453; 2001 1183, 5731; 2002 3690).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 197",
+      "note": "SR 0.120",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 197",
+      "note": "Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291; 2003 6591; 2005 951).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 197",
+      "note": "AS 2007 5765",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 197",
+      "note": "SR 831.20",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 197",
+      "note": "Art. 83 hat heute eine neue Fassung. Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291; 2003 6591; 2005 951).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 197",
+      "note": "SR 725.113.11",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 197",
+      "note": "AS 2007 5765",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 197",
+      "note": "Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291; 2003 6591; 2005 951).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 197",
+      "note": "AS 2007 5765",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 197",
+      "note": "Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291; 2003 6591; 2005 951).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 197",
+      "note": "SR 831.10",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 197",
+      "note": "Diese Ziffer wurde nicht verwendet.",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 197",
+      "note": "Angenommen in der Volksabstimmung vom 27. Nov. 2005, in Kraft seit 27. Nov. 2005 (BB vom 17. Juni 2005, BRB vom 19. Jan. 2006 – AS 2006 89; BBl 2003 6903; 2004 4937; 2005 4039; 2006 1061).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 197",
+      "note": "Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010 (BB vom 18. Juni 2010, BRB 17. März 2011 – AS 2011 1199; BBl 2008 1927; 2009 5097; 2010 4241; 2011 2771).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 197",
+      "note": "Angenommen in der Volksabstimmung vom 11. März 2012, in Kraft seit 11. März 2012 (BB vom 17. Juni 2011, BRB vom 20. Juni 2012 – AS 2012 3627; BBl 2008 1113, 8757; 2011 4825; 2012 6623).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 197",
+      "note": "Angenommen in der Volksabstimmung vom 3. März 2013, in Kraft seit 3. März 2013 (BRB vom 15. Nov. 2012 und 30. April 2013 – AS 2013 1303; BBl 2006 8755; 2008 2577; 2009 299; 2012 9219; 2013 3129).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 197",
+      "note": "Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 9. Febr. 2014 (BB vom 27. Sept. 2013, BRB vom 13. Mai 2014 – AS 2014 1391; BBl 2011 6269; 2012 3869; 2013 291, 7351; 2014 4117).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 197",
+      "note": "Angenommen in der Volksabstimmung vom 7. März 2021, in Kraft seit 7. März 2021 (BB vom 19. Juni 2020, BRB vom 31. Mai 2021 – AS 2021 310; BBl 2017 6447; 2019 2913; 2020 5507; 2021 1185).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 197",
+      "note": "Angenommen in der Volksabstimmung vom 28. Nov. 2021, in Kraft seit 28. Nov. 2021 (BB vom 18. Juni 2021, BRB vom 11. Apr. 2022 – AS 2022 240; BBl 2017 7724; 2018 7653; 2021 1488; 2022 894).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 197",
+      "note": "Angenommen in der Volksabstimmung vom 13. Febr. 2022, in Kraft seit 13. Febr. 2022 (BB vom 1. Okt. 2021, BRB vom 11. Apr. 2022 – AS 2022 241; BBl 2019 6883; 2020 7049; 2021 2315; 2022 895).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 197",
+      "note": "Angenommen in der Volksabstimmung vom 18. Juni 2023, in Kraft seit 1. Jan. 2024 (BB vom 16. Dez. 2022, BRB vom 12. April 2023, BRB vom 28. Aug. 2023 – AS 2023 482; BBl 2022 1700; 2023 970, 2015).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 197",
+      "note": "Angenommen in der Volksabstimmung vom 3. März 2024, in Kraft seit 3. März 2024 (BB vom 17. März 2023, BRB vom 7. Mai 2024 – AS 2024 197; BBl 2021 1505; 2022 1485; 2023 781; 2024 996).",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "Art. 197",
+      "note": "BB vom 28. Sept. 1999 (AS 1999 2555; BBl 1999 7922)",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "nach Art. 197",
+      "note": "[BS 1 3; AS 1949 1511; 1951 606; 1957 1027; 1958 362, 768, 770; 1959 224, 912; 1961 476; 1962 749, 1637, 1804; 1964 97; 1966 1672; 1969 1249; 1970 1649; 1971 325, 905, 907; 1972 1481, 1484; 1973 429, 1051, 1455; 1974 721; 1975 1205; 1976 713, 715, 2003; 1977 807, 1849, 2228, 2230; 1978 212, 484, 1578; 1979 678; 1980 380; 1981 1243, 1244; 1982 138; 1983 240, 444; 1984 290; 1985 150, 151, 658, 659, 1025, 1026, 1648; 1987 282, 1125; 1988 352; 1991 246, 247, 1122; 1992 1578, 1579; 1993 3040, 3041; 1994 258, 263, 265, 267, 1096, 1097, 1099, 1101; 1995 1455; 1996 1490, 1491, 1492, 2502; 1998 918, 2031; 1999 741, 743, 1239, 1341]",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "nach Art. 197",
+      "note": "Art. 105",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "nach Art. 197",
+      "note": "Art. 86 Abs. 2",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    },
+    {
+      "provision": "nach Art. 197",
+      "note": "Siehe heute: Art. 139b",
+      "source": "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+    }
+  ]
+}
