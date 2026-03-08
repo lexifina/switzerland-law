@@ -118,7 +118,7 @@ SR 101 · BV · <https://fedlex.data.admin.ch/eli/cc/1999/404>
 | [Art. 96](art-096.md) | Wettbewerbspolitik | 0 |  |
 | [Art. 97](art-097.md) | Schutz der Konsumentinnen und Konsumenten | 0 |  |
 | [Art. 98](art-098.md) | Banken und Versicherungen | 0 |  |
-| [Art. 99](art-099.md) | Geld- und Währungspolitik | 0 |  |
+| [Art. 99](art-099.md) | Geld- und Währungspolitik | 1 | 2026-03-08 |
 | [Art. 100](art-100.md) | Konjunkturpolitik | 0 |  |
 | [Art. 101](art-101.md) | Aussenwirtschaftspolitik | 0 |  |
 | [Art. 102](art-102.md) | Landesversorgung | 0 |  |
@@ -236,3 +236,5 @@ SR 101 · BV · <https://fedlex.data.admin.ch/eli/cc/1999/404>
 | [Art. 195](art-195.md) | Inkrafttreten | 0 |  |
 | [Art. 196](art-196.md) | Übergangsbestimmungen gemäss Bundesbeschluss vom 18. Dezember 1998 über eine neue Bundesverfassung | 0 |  |
 | [Art. 197](art-197.md) | Übergangsbestimmungen nach Annahme der Bundesverfassung vom 18. April 1999 | 5 | 2024-03-03 |
+
+Art. 99 Abs. 1bis und 2bis: text from the decree of 17 September 2025 (<https://fedlex.data.admin.ch/eli/fga/2025/2885>, sha256 a5977f6d91238b40fd33cfac520bfa72b7bb852596ca1f86bf6b06fefadf455c); result of the vote of 8 March 2026 (<https://fedlex.data.admin.ch/eli/fga/2026/3252>, sha256 51c842fbf0a6c721ef678e4e8bf481b7165efcd24bcdf1fb10ce15d3cab9cd4e); retrieved 2026-12-10.
