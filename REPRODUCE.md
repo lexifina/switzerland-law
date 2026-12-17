@@ -55,7 +55,7 @@ They ran with Python 3.12.10 and git version 2.46.0.windows.1 on Windows 11. No 
 
 Everything below is done by the tools, deterministically.
 
-- **Text.** Each article of each version is one file, `<SR number>/art-NNN.md`. Each paragraph (Absatz) and each list
+- **Text.** Each article of each version is one file, `landesrecht/<first digit>/<SR number>/art-NNN.md` (SR 1 to 9) or `internationales-recht/0.<first digit>/<SR number>/art-NNN.md` (SR 0); until 2026-12-17 the act folders were at the top level. Each paragraph (Absatz) and each list
   item is one line, with its number; headings inside an article are `##` lines. Footnotes are read separately and left
   out of the text. Footnote markers left in older converted versions (`OR<sup>1)</sup>`) are dropped, and a difference
   of typesetting alone ("..." and "…") is not a change.

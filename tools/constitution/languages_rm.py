@@ -44,10 +44,10 @@ def main():
     files, words = L.convert(raw)
     bad = [n for n, md in files.items() if ''.join(L.md_words(md)) != ''.join(words[n])]
     assert not bad, bad[:5]
-    de = sorted(p.name for p in (a.repo / '101').glob('art-*.md'))
+    de = sorted(p.name for p in (a.repo / 'landesrecht/1/101').glob('art-*.md'))
     assert sorted(n for n in files if n.startswith('art-')) == de
     print(f'rm: {len(files)}/{len(files)} files match the XML character for character; article set equals 101/')
-    d = a.repo / '101' / 'rm'
+    d = a.repo / 'landesrecht/1/101' / 'rm'
     d.mkdir(exist_ok=True)
     for n, md in files.items():
         (d / n).write_text(md, encoding='utf-8', newline='\n')

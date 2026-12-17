@@ -22,6 +22,14 @@ def file_name(key: str) -> str:
     return f'art-{int(m.group(1)):03d}{m.group(2)}.md' if m else f'{key}.md'
 
 
+def folder(slug: str, sr: str) -> str:
+    """The act's folder: landesrecht/<first digit>/<slug> (SR 1 to 9) or internationales-recht/0.<digit>/<slug> (SR 0).
+    Until 2026-12-17 every act folder was at the top of the repository."""
+    if sr.startswith('0.'):
+        return f'internationales-recht/{sr[:3]}/{slug}'
+    return f'landesrecht/{sr[:1]}/{slug}' if sr[:1].isdigit() else slug
+
+
 def body(md: str) -> str:
     lines = [l.strip() for l in md.split('\n')[1:] if l.strip()]
     return '\n'.join(re.sub(r'^(## |- )', '', l) for l in lines)
@@ -53,23 +61,28 @@ def main():
     only = set(args.only.split(',')) if args.only else None
     today = json.loads((data.parent / 'index.json').read_text(encoding='utf-8'))['built']
     cat = Cat(args.repo)
+    srs = {r['slug']: r.get('sr') or '' for r in json.loads((Path(args.repo) / 'data' / 'erlasse.json').read_text(encoding='utf-8'))}
     checked = bad = 0
     for f in sorted(data.glob('*.json.gz')):
         slug = f.name[:-len('.json.gz')]
         if only and slug not in only:
             continue
         info = json.loads(gzip.decompress(f.read_bytes()))
+        where = folder(slug, srs.get(slug, ''))
         # Each branch's commits to this act, newest first, with the author's day.
         logs = {}
         for branch in ('main', 'future'):
-            out = subprocess.run(['git', 'log', '--no-merges', '--format=%H %ad', '--date=format:%Y-%m-%d', branch, '--', slug],
+            out = subprocess.run(['git', 'log', '--no-merges', '--format=%H %ad', '--date=format:%Y-%m-%d', branch, '--', where, slug],
                                  cwd=args.repo, capture_output=True, text=True)
             logs[branch] = [l.split() for l in out.stdout.splitlines()] if out.returncode == 0 else []
 
         def at(day: str, path: str) -> str | None:
             branch = 'future' if day > today and logs['future'] else 'main'
             commit = next((h for h, d in logs[branch] if d <= day), None)
-            return cat.read(f'{commit}:{path}') if commit else None
+            if not commit:
+                return None
+            got = cat.read(f'{commit}:{where}/{path.split("/", 1)[1]}')
+            return got if got is not None else cat.read(f'{commit}:{path}')
         # Every article on every day a consolidated version applies from, so a version that changed nothing (or only a
         # heading) is checked against the latest commit up to that day, not only the days a commit was made.
         for cons in info['versions']:

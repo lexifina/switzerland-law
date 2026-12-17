@@ -75,20 +75,20 @@ def main():
                      r'Ständen angenommen worden', r), 'result: counter-proposal not found as accepted'
     assert 'Volksabstimmung vom 8. März 2026' in r
 
-    rel = '101/art-099.md'
+    rel = 'landesrecht/1/101/art-099.md'
     old = (repo / rel).read_text(encoding='utf-8')
     paras = old.rstrip('\n').split('\n\n')
     assert paras[0] == '# Art. 99 Geld- und Währungspolitik' and [p.split(' ', 1)[0] for p in paras[1:]] == ['1', '2', '3', '4'], paras
     out = [paras[0], paras[1], '1bis ' + new['1bis'], paras[2], '2bis ' + new['2bis'], paras[3], paras[4]]
     (repo / rel).write_text('\n\n'.join(out) + '\n', encoding='utf-8', newline='\n')
 
-    readme = (repo / '101/README.md').read_text(encoding='utf-8')
+    readme = (repo / 'landesrecht/1/101/README.md').read_text(encoding='utf-8')
     row = '| [Art. 99](art-099.md) | Geld- und Währungspolitik | 0 |  |'
     assert row in readme
     readme = readme.replace(row, f'| [Art. 99](art-099.md) | Geld- und Währungspolitik | 1 | {DAY} |')
     readme = readme.rstrip('\n') + (f'\n\nArt. 99 Abs. 1bis und 2bis: text from the decree of 17 September 2025 (<{DECREE[0]}>, sha256 {sha_d}); '
                                     f'result of the vote of 8 March 2026 (<{RESULT[0]}>, sha256 {sha_r}); retrieved {dt.date.today().isoformat()}.\n')
-    (repo / '101/README.md').write_text(readme, encoding='utf-8', newline='\n')
+    (repo / 'landesrecht/1/101/README.md').write_text(readme, encoding='utf-8', newline='\n')
 
     msg = f'''BV: Art. 99 (BBl 2025 2885)
 
@@ -111,7 +111,7 @@ Source: {DECREE[0]}
 Result: {RESULT[0]}
 Kind: constitution
 '''
-    paths = [rel, '101/README.md', 'tools/constitution/append.py']
+    paths = [rel, 'landesrecht/1/101/README.md', 'tools/constitution/append.py']
     me, tool = Path(__file__).resolve(), repo / 'tools/constitution/append.py'
     if me != tool:
         tool.parent.mkdir(parents=True, exist_ok=True)

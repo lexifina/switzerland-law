@@ -36,6 +36,15 @@ def slug_of(sr: str | None, eli: str) -> str:
     return sr if sr and re.fullmatch(r'[0-9.]+[a-z]?', sr) else 'eli-' + eli.replace('cc/', '').replace('/', '-')
 
 
+def folder(slug: str, sr: str | None) -> str:
+    """The act's folder in the repository: landesrecht/<first digit>/<slug> for SR 1 to 9, internationales-recht/
+    0.<first digit>/<slug> for SR 0 (the two parts of the Classified Compilation and their first groups)."""
+    sr = sr or ''
+    if sr.startswith('0.'):
+        return f'internationales-recht/{sr[:3]}/{slug}'
+    return f'landesrecht/{sr[:1]}/{slug}' if sr[:1].isdigit() else slug
+
+
 def clean(s: str | None) -> str | None:
     return B.plain(s) if s else s
 
@@ -332,8 +341,8 @@ def main():
                     touched.setdefault(cause, []).append({'act': r['slug'], 'key': key, 'label': label, 'from': frm, 'kind': kind})
                     votes.setdefault(cause, set()).update(vote)
                 mark = None if md is None else stream.blob(md)
-                events.setdefault((frm, r['slug'], cause), []).append((f'{r["slug"]}/{B.file_name(key)}', mark, label, kind))
-            readmes[r['slug']] = r['readme']
+                events.setdefault((frm, r['slug'], cause), []).append((f'{folder(r["slug"], r["row"]["sr"])}/{B.file_name(key)}', mark, label, kind))
+            readmes[folder(r['slug'], r['row']['sr'])] = r['readme']
             if n % 250 == 0:
                 print(f'  {n}/{len(acts)} acts, {stats["versions"]} versions, {time.time() - t0:.0f}s', flush=True)
 
@@ -407,7 +416,7 @@ def main():
         'has_future_branch': True,
         'future_branch': 'future',
         'dates': {'commit': 'in-force', 'other_trailers': ['Adopted', 'Vote', 'Published'], 'time': '12:00 Europe/Zurich'},
-        'citation': {'file': r'([0-9.]+[a-z]?|eli-[^/]+)/art-0*([0-9]+[a-z]*)\.md', 'cites': r'(Artikel|Art\.) ?{n}([^0-9a-z]|$)'},
+        'citation': {'file': r'(?:(?:landesrecht|internationales-recht)/[0-9.]+/)?([0-9.]+[a-z]?|eli-[^/]+)/art-0*([0-9]+[a-z]*)\.md', 'cites': r'(Artikel|Art\.) ?{n}([^0-9a-z]|$)'},
         'scope': {
             'trailer': 'Applies', 'groups': 'any one line', 'conditions': 'all of a line',
             'when_absent': 'no scope note found; not a statement that the change reaches every case',
