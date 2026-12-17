@@ -13,7 +13,7 @@ Teil von [lexifina/global-law](https://github.com/lexifina/global-law), einer Gi
 
 **Was es jetzt enthält:** 5’874 Erlasse der Systematischen Rechtssammlung (SR), die Fedlex als strukturierten Text veröffentlicht, 2’642 des Landesrechts und 3’232 Staatsverträge, mit 12’121 Fassungen und 23’602 Änderungen an Artikeln: 17’667 durch Änderungserlasse und 5’935 Berichtigungen des konsolidierten Texts. Beschlossene, aber noch nicht in Kraft getretene Änderungen, bis 2033, liegen im Zweig `future`. [`data/erlasse.json`](data/erlasse.json) führt jeden Erlass mit SR-Nummer, Titeln, Status und Fassungen an; [`erlasse.csv`](erlasse.csv) führt jeden Änderungserlass mit seinen Daten an.
 
-Jeder Erlass ist ein Ordner, benannt nach seiner SR-Nummer, und jeder Artikel eine Datei (`822.11/art-046.md` ist Art. 46 des Arbeitsgesetzes, SR 822.11; `101/` ist die Bundesverfassung); ein Erlass, dessen SR-Nummer auf einen anderen Erlass übergegangen ist, ist nach seiner ELI benannt (`eli-2000-10`). Jeder Absatz ist eine Zeile.
+Jeder Erlass ist ein Ordner, benannt nach seiner SR-Nummer, in `landesrecht/` (SR 1 bis 9) oder `internationales-recht/` (SR 0) unter der ersten Gruppe seiner Nummer, und jeder Artikel eine Datei (`landesrecht/8/822.11/art-046.md` ist Art. 46 des Arbeitsgesetzes, SR 822.11; `landesrecht/1/101/` ist die Bundesverfassung); ein Erlass, dessen SR-Nummer auf einen anderen Erlass übergegangen ist, ist nach seiner ELI benannt (`eli-2000-10`). Jeder Absatz ist eine Zeile.
 
 Der Text ist auf Deutsch, so wie ihn Fedlex veröffentlicht. Der französische und der italienische Wortlaut, die gleichermassen massgebend sind, und die englischen Übersetzungen auf Fedlex, die keine Rechtskraft haben, sind nicht Teil dieses Bestands.
 
@@ -21,9 +21,9 @@ Der Text ist auf Deutsch, so wie ihn Fedlex veröffentlicht. Der französische u
 
 | Frage | Befehl |
 | --- | --- |
-| Jede Änderung von Art. 46 des Arbeitsgesetzes | `git log -p --word-diff -- 822.11/art-046.md` |
-| Welcher Erlass hat jede Zeile von Art. 46 geschrieben? | `git blame 822.11/art-046.md` |
-| Jede Fassung des Arbeitsgesetzes, mit dem Tag ihres Inkrafttretens | `git log --date=short --format="%h %ad %an" -- "822.11/art-*"` |
+| Jede Änderung von Art. 46 des Arbeitsgesetzes | `git log -p --word-diff -- landesrecht/8/822.11/art-046.md` |
+| Welcher Erlass hat jede Zeile von Art. 46 geschrieben? | `git blame landesrecht/8/822.11/art-046.md` |
+| Jede Fassung des Arbeitsgesetzes, mit dem Tag ihres Inkrafttretens | `git log --date=short --format="%h %ad %an" -- "landesrecht/8/822.11/art-*"` |
 | Art. 46 in der am 1. Januar 2023 geltenden Fassung | `python tools/stand_am.py 2023-01-01 822.11 46` |
 
 **Ausserhalb von Git** stellen wir diesen Bestand auch öffentlich und kostenlos bereit:
@@ -40,7 +40,7 @@ Beide Assistenten lesen den Bestand über den kostenlosen Connector Global law (
 ```sh
 git clone --depth 1 https://github.com/lexifina/global-law && cd global-law
 python3 tools/countries.py add switzerland/bund/acts
-python3 tools/law.py show 2026-01-01 switzerland/bund/acts/822.11/art-046.md
+python3 tools/law.py show 2026-01-01 switzerland/bund/acts/landesrecht/8/822.11/art-046.md
 ```
 
 In Claude Code, Cursor, VS Code oder Codex geöffnet, startet der Klon auch einen lokalen MCP-Server mit denselben Werkzeugen ([MCP.md](https://github.com/lexifina/global-law/blob/main/MCP.md)).

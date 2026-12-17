@@ -60,7 +60,7 @@ def git(repo, *a, env=None):
 
 
 def authors(repo):
-    notes = json.loads((repo / '101' / 'notes.json').read_text(encoding='utf-8'))['notes']
+    notes = json.loads((repo / 'landesrecht/1/101' / 'notes.json').read_text(encoding='utf-8'))['notes']
     by = {}
     for n in notes:
         for d, m, y in re.findall(r'in Kraft seit (\d+)\.\s*(\w+\.?)\s*(\d{4})', n['note']):
@@ -88,14 +88,16 @@ def main():
             out = work / 'src' / 'pdf' / f'{d}.pdf'
             if f.endswith('.pdf') and d < '2021' and not out.exists():
                 out.write_bytes(urllib.request.urlopen(urllib.request.Request(f, headers={'User-Agent': 'Mozilla/5.0'}), timeout=120).read())
-    first = git(repo, 'log', '--format=%H', '--reverse', '--', '101').split()[0]
+    first = git(repo, 'log', '--format=%H', '--reverse', '--', 'landesrecht/1/101', '101').split()[0]
     for sub, ref in (('v2021/101', first), ('out-de', 'HEAD')):
         d = work / sub
         shutil.rmtree(d, ignore_errors=True)
         d.mkdir(parents=True)
-        for name in git(repo, 'ls-tree', '--name-only', f'{ref}:101').split():
+        # Until 2026-12-17 the Constitution was 101/ at the top level; it is landesrecht/1/101/ since.
+        at = 'landesrecht/1/101' if git(repo, 'ls-tree', '--name-only', ref, 'landesrecht/1/101').strip() else '101'
+        for name in git(repo, 'ls-tree', '--name-only', f'{ref}:{at}').split():
             if name.endswith('.md') and name != 'README.md':
-                (d / name).write_text(git(repo, 'show', f'{ref}:101/{name}'), encoding='utf-8', newline='\n')
+                (d / name).write_text(git(repo, 'show', f'{ref}:{at}/{name}'), encoding='utf-8', newline='\n')
     os.chdir(work)
     sys.path.insert(0, str(HERE))
     import hist  # noqa: E402
@@ -109,7 +111,7 @@ def main():
                 (hd / d / n).unlink(missing_ok=True)
     by = authors(repo)
     dates = sorted(p.name for p in hd.iterdir() if p.is_dir())
-    base = repo / '101'
+    base = repo / 'landesrecht/1/101'
     current = {p.name: p.read_bytes() for p in base.glob('*.md') if p.name != 'README.md'}
     for k, d in enumerate(dates):
         files = {p.name: p.read_bytes() for p in (hd / d).glob('*.md')}
@@ -138,7 +140,7 @@ def main():
 
 
 def commit(repo, day, author, subj, dry, kind, current=False):
-    git(repo, 'add', '-A', '--', '101/*.md', 'tools/constitution/history2000')
+    git(repo, 'add', '-A', '--', 'landesrecht/1/101/*.md', 'tools/constitution/history2000')
     if subprocess.run(['git', '-C', str(repo), 'diff', '--cached', '--quiet']).returncode == 0:
         print('no change:', subj)
         return

@@ -202,10 +202,10 @@ def main():
         files, words = convert(raws[l])
         bad = [n for n, md in files.items() if ''.join(md_words(md)) != ''.join(words[n])]
         assert not bad, (l, bad[:5])
-        de = sorted(p.name for p in (a.repo / '101').glob('art-*.md'))
+        de = sorted(p.name for p in (a.repo / 'landesrecht/1/101').glob('art-*.md'))
         assert sorted(n for n in files if n.startswith('art-')) == de, l
         print(f'{l}: {len(files)}/{len(files)} files match the XML character for character')
-        d = a.repo / '101' / l
+        d = a.repo / 'landesrecht/1/101' / l
         d.mkdir(exist_ok=True)
         for n, md in files.items():
             (d / n).write_text(md, encoding='utf-8', newline='\n')
@@ -230,7 +230,7 @@ def main():
         t = decree_text(decs[l])
         new = dict(re.findall(r'(?:^|\b2bis )(1bis|2bis) ([^\n]+?\.)$', t, re.M))
         assert new == info['new'], (l, new)
-        f = a.repo / '101' / l / 'art-099.md'
+        f = a.repo / 'landesrecht/1/101' / l / 'art-099.md'
         lines = f.read_text(encoding='utf-8').split('\n\n')
         assert [x[:2] for x in lines[1:5]] == ['1 ', '2 ', '3 ', '4 '], lines
         out = [lines[0], lines[1], '1bis ' + new['1bis'], lines[2], '2bis ' + new['2bis'], lines[3], lines[4]]
@@ -240,7 +240,7 @@ def main():
         r.write_text(r.read_text(encoding='utf-8') + f'\nArt. 99 para. 1bis and 2bis: text of the decree of 17 September '
                      f'2025 (<{DECREE.format(l=l)}>, sha256 {sha}), accepted by people and cantons on 8 March 2026.\n',
                      encoding='utf-8', newline='\n')
-    commit(a.repo, ['101/fr', '101/it'], ('BBl 2025 2885', 'bbl-2025-2885@fedlex.invalid'), '2026-03-08',
+    commit(a.repo, ['landesrecht/1/101/fr', 'landesrecht/1/101/it'], ('BBl 2025 2885', 'bbl-2025-2885@fedlex.invalid'), '2026-03-08',
            'BV: Art. 99 französisch und italienisch (FF 2025 2885)\n\n'
            'Art. 99 para. 1bis and 2bis in the French and Italian texts, from the decree of 17 September 2025 (FF 2025 2885),\n'
            'accepted by people and cantons on 8 March 2026, as in the German text.\n\n'

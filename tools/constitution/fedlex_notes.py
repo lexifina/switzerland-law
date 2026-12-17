@@ -8,7 +8,7 @@ import json, re, sys, urllib.request, html
 from pathlib import Path
 URL = ('https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/404/20240303/de/xml/'
        'fedlex-data-admin-ch-eli-cc-1999-404-20240303-de-xml-10.xml')
-D = Path(__file__).resolve().parents[2] / '101'
+D = Path(__file__).resolve().parents[2] / 'landesrecht' / '1' / '101'
 src = Path(sys.argv[1]); src.mkdir(parents=True, exist_ok=True)
 f = src / 'bv-20240303-de.xml'
 if not f.exists():

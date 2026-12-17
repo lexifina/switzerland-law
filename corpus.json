@@ -22,7 +22,7 @@
     "time": "12:00 Europe/Zurich"
   },
   "citation": {
-    "file": "([0-9.]+[a-z]?|eli-[^/]+)/art-0*([0-9]+[a-z]*)\\.md",
+    "file": "(?:(?:landesrecht|internationales-recht)/[0-9.]+/)?([0-9.]+[a-z]?|eli-[^/]+)/art-0*([0-9]+[a-z]*)\\.md",
     "cites": "(Artikel|Art\\.) ?{n}([^0-9a-z]|$)"
   },
   "scope": {

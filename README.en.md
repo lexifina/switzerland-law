@@ -13,7 +13,7 @@ Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git h
 
 **What is in it now:** 5,874 acts of the Classified Compilation (SR) that Fedlex publishes as structured text, 2,642 of federal law and 3,232 international treaties, with 12,121 versions and 23,602 changes to articles: 17,667 made by amending acts and 5,935 corrections of the consolidated text. Changes adopted but not yet in force, up to 2033, are on the branch `future`. [`data/erlasse.json`](data/erlasse.json) lists every act with its SR number, titles, status and versions; [`erlasse.csv`](erlasse.csv) lists every amending act with its dates.
 
-Each act is a folder named by its SR number and each article a file (`822.11/art-046.md` is Art. 46 of the Arbeitsgesetz, the Labour Act, SR 822.11; `101/` is the Federal Constitution); an act whose SR number passed to another act is named by its ELI (`eli-2000-10`). Each paragraph is one line.
+Each act is a folder named by its SR number, in `landesrecht/` (SR 1 to 9) or `internationales-recht/` (SR 0) under the first group of its number, and each article a file (`landesrecht/8/822.11/art-046.md` is Art. 46 of the Arbeitsgesetz, the Labour Act, SR 822.11; `landesrecht/1/101/` is the Federal Constitution); an act whose SR number passed to another act is named by its ELI (`eli-2000-10`). Each paragraph is one line.
 
 The text is in German, as Fedlex publishes it. French and Italian, equally authoritative, and Fedlex's English translations, which have no legal force, are not part of this record.
 
@@ -21,9 +21,9 @@ The text is in German, as Fedlex publishes it. French and Italian, equally autho
 
 | Question | Command |
 | --- | --- |
-| Every change to Art. 46 of the Labour Act | `git log -p --word-diff -- 822.11/art-046.md` |
-| Which act wrote each line of Art. 46? | `git blame 822.11/art-046.md` |
-| Every version of the Labour Act, with the day each took effect | `git log --date=short --format="%h %ad %an" -- "822.11/art-*"` |
+| Every change to Art. 46 of the Labour Act | `git log -p --word-diff -- landesrecht/8/822.11/art-046.md` |
+| Which act wrote each line of Art. 46? | `git blame landesrecht/8/822.11/art-046.md` |
+| Every version of the Labour Act, with the day each took effect | `git log --date=short --format="%h %ad %an" -- "landesrecht/8/822.11/art-*"` |
 | Art. 46 as in force on 1 January 2023 | `python tools/stand_am.py 2023-01-01 822.11 46` |
 
 **Outside git**, we also host this record publicly, for free:
@@ -40,7 +40,7 @@ Both assistants read the record through the free Global law connector (MCP, `htt
 ```sh
 git clone --depth 1 https://github.com/lexifina/global-law && cd global-law
 python3 tools/countries.py add switzerland/bund/acts
-python3 tools/law.py show 2026-01-01 switzerland/bund/acts/822.11/art-046.md
+python3 tools/law.py show 2026-01-01 switzerland/bund/acts/landesrecht/8/822.11/art-046.md
 ```
 
 Opened in Claude Code, Cursor, VS Code or Codex, the clone also starts a local MCP server with the same tools ([MCP.md](https://github.com/lexifina/global-law/blob/main/MCP.md)).
