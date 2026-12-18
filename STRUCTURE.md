@@ -28,7 +28,9 @@ European Convention on Human Rights, SR 0.101, is `internationales-recht/0.1/0.1
   - `0.8/` Gesundheit – Arbeit – Soziale Sicherheit (340)
   - `0.9/` Wirtschaft – Technische Zusammenarbeit (473)
 - `data/`: tables the tools read (`erlasse.json`: every act with its SR number, folder name, title and version
-  counts; `versionen.json`: every version with its Fedlex link) and the completeness chart.
+  counts; `versionen.json`: every version with its Fedlex link; `paths.json`: each act's folder, by the name its
+  folder had at the top of the repository until 2026-12-17, with the rules for a new act's folder, in the form
+  the shared publisher reads) and the completeness chart.
 - `tools/`: the build, append, check and reading scripts (`stand_am.py` reads an act on a given day;
   `constitution/` holds the scripts that added the Constitution's history and its other languages).
 - `vulnerabilities/` and `visualisations/`: placeholders, each with a `README.md`.
